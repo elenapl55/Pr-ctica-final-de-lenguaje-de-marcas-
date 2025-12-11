@@ -1,0 +1,165 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  margin: 50px;
+  font-family: "Stack Sans Headline", sans-serif;
+  background-color: #f8f7f2;
+}
+nav a {
+  margin-right: 20px; 
+  text-decoration: none;
+}
+.menu{
+    position: fixed; /*siempre visible arriba*/
+
+    top: 0;
+    left: 0; /*Ponemos arriba del todo*/
+
+    width: 100%;
+    background: #D8C4B6;
+
+    padding: 12px; /*Espacio entre elementos y los bordes del menu*/
+
+    display: flex; /*Espacio entre elementos*/
+    gap: 20px;
+
+    z-index: 3; /*Encima del resto*/
+    justify-content: center;
+    
+    
+}
+nav{
+  text-align: center;
+  background-color: #D8C4B6;
+  padding: 10px;
+}
+table{
+  border-collapse: collapse; 
+  width: 50%; 
+  margin: 50px auto; 
+}
+td {
+  border: 2px solid ; 
+  padding: 10px; 
+  font-size: 16px; 
+  
+}
+th{
+  border: 2px solid; 
+  padding: 10px; 
+  font-size: 16px; 
+  background-color:#9e7a60;
+}
+.clase{
+  text-align: center;
+}
+header{
+  margin-bottom: 60px;
+}
+h1 {
+  line-height: 1.8px; /* Reduce el espacio entre líneas del título */
+  margin-bottom: 0.5em; /* También puedes reducir el margen inferior */
+  margin-top: 60px;
+  color:#5e4737;
+  font-size: 40px;
+}
+
+h2 {
+  line-height: 1.6; /* Subtítulo más compacto */
+  margin-top: 0.2em; /* Reduce el espacio entre título y subtítulo */
+  color:#5e4737;
+}
+
+.recomendados{
+  background-color: white;
+  padding: 10px;
+  margin-bottom: 20px;
+  margin-top: 4px;
+  border:4px solid#5e4737
+}
+
+ h4{
+  color: #896851;
+  display: inline-block;
+  font-size: 25px;
+  margin-bottom: 4px;
+}
+
+.clase{
+  background-color: #c4b1a4;
+}
+
+#recomendaciones,#autores,#contacto{
+  font-size: 30px;
+}
+
+footer{
+  text-align: center;
+}
+
+tr{
+  background-color: white;
+}
+.fila-imagenes {
+    display: flex;              /* Las pone en horizontal */
+    justify-content: center;    /* Centra todo */
+    gap: 40px;                  /* Espacio entre imágenes */
+    margin: 30px 0;             
+}
+
+.fila-imagenes img {
+    width: 200px;   /* Tamaño más pequeño */
+    height: auto;   
+    border-radius: 8px; /* Si quieres que se vean más cute */
+}
+
+.autores-horizontal {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.libros {
+  background-color: white;
+  padding: 20px;
+  border: 2px solid #c4b1a4;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+}
+h3{
+  background-color: #5e4737;
+  padding: 10px;
+}
+h3::before {
+  content: "• ";
+  
+  color: #D8C4B6;
+  
+}
+
+a:hover {
+  color: rgb(218, 53, 180);
+}
+
+a:focus{
+  box-shadow: 1px 1px 6px rgba(218, 53, 180);
+}
+.titulo-con-icono {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* espacio entre título e icono */
+}
+
+.titulo-con-icono img {
+  margin-top: 40px; /* baja un poco la imagen para que esté alineada */
+}
+
+hr{
+  border-top: 2px solid #5e4737;
+  width: 80%;
+  margin: auto;
+}
